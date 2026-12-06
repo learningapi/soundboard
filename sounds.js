@@ -3238,11 +3238,6 @@ export const sounds =
     "mp3": "/media/sounds/nonono-flowery.mp3"
   },
   {
-    "name": "N¡ğğa",
-    "color": "rgb(203, 82, 255)",
-    "mp3": "/media/sounds/n-gga_wVlfJQi.mp3"
-  },
-  {
     "name": "To be Continued (jojo)",
     "color": "rgb(204, 153, 51)",
     "mp3": "/media/sounds/untitled_1071.mp3"
@@ -3818,11 +3813,6 @@ export const sounds =
     "mp3": "/media/sounds/android-sound-effect-meme_tcbuori.mp3"
   },
   {
-    "name": "You stupid n",
-    "color": "rgb(255, 0, 0)",
-    "mp3": "/media/sounds/you-stupid-n_Pa8zoCL.mp3"
-  },
-  {
     "name": "Are you serious right neow bro",
     "color": "rgb(138, 61, 61)",
     "mp3": "/media/sounds/are-you-serious-right-neow-bro.mp3"
@@ -4361,11 +4351,6 @@ export const sounds =
     "name": "THE LOUDEST NOISE EVER!",
     "color": "rgb(255, 247, 246)",
     "mp3": "/media/sounds/the-loudest-noise-ever.mp3"
-  },
-  {
-    "name": "Jew Meme",
-    "color": "rgb(255, 0, 0)",
-    "mp3": "/media/sounds/jew-meme_xllftoz.mp3"
   },
   {
     "name": "Pufferfish",
